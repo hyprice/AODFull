@@ -48,7 +48,11 @@ Author: **Hyprice** · Version 1.1
 4. Paste the command below into a terminal such as Termux or another terminal emulator:
 ```
 
-su F=/data/data/com.transsion.aod/files mkdir -p $F cp /sdcard/Download/foto.jpg $F/aodfull.jpg chown system:system $F $F/aodfull.jpg
+su
+F=/data/data/com.transsion.aod/files
+mkdir -p $F
+cp /sdcard/Download/foto.jpg $F/aodfull.jpg
+chown system:system $F $F/aodfull.jpg
 
 ```
 5. Reboot, select the AOD **Photo Frame** style, then lock the screen.
