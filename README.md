@@ -1,4 +1,4 @@
-##INDONESIAN VERSION
+## INDONESIAN VERSION
 
 # AODFull
 
@@ -29,39 +29,31 @@ Author: **Hyprice** · Versi 1.1
 APK hasil build sendiri punya tanda tangan berbeda: uninstall versi lama dulu.
 
 
-##ENGLISH VERSION:
+## ENGLISH VERSION:
 
-AODFull
+# AODFull
 
-An Xposed module for Tecno AOD ("com.transsion.aod"): transforms the Photo Frame style into a full-screen photo display with a stacked, glass-style clock.
+An Xposed module for Tecno AOD (`com.transsion.aod`): transforms the Photo Frame style into a full-screen photo with a stacked glass-style clock.
 
-Author: Hyprice · Version 1.1
+Author: **Hyprice** · Version 1.1
 
-Requirements
+## Requirements
+- HiOS 16 (built from AlwaysOnDisplay 16.03.00.057)
+- Root (KernelSU-Next), Zygisk Next, and Vector/LSPosed
 
-- HiOS 16 (built using AlwaysOnDisplay 16.03.00.057)
-- Root access (KernelSU-Next), Zygisk Next, and Vector/LSPosed
-
-Installation
-
-1. Install the APK and enable the module in Vector. Set the scope to AlwaysOnDisplay.
-
-2. Copy your desired photo into the Download folder.
-
+## Installation
+1. Install the APK and enable it in Vector, scope: **AlwaysOnDisplay**.
+2. Copy your desired photo to the Download folder.
 3. Rename the file to "foto.jpg".
+4. Paste the command below into a terminal such as Termux or another terminal emulator:
+```
 
-4. Paste the following commands into a terminal emulator such as Termux:
-   
-   su
-F=/data/data/com.transsion.aod/files
-mkdir -p $F
-cp /sdcard/Download/foto.jpg $F/aodfull.jpg
-chown system:system $F $F/aodfull.jpg
+su F=/data/data/com.transsion.aod/files mkdir -p $F cp /sdcard/Download/foto.jpg $F/aodfull.jpg chown system:system $F $F/aodfull.jpg
 
-5. Reboot your device, select the Photo Frame AOD style, and lock your screen.
+```
+5. Reboot, select the AOD **Photo Frame** style, then lock the screen.
 
-Building
+## Build
+`sh build.sh` (required packages are listed in the script).
 
-Run "sh build.sh" (required packages are listed in the script).
-
-Self-built APKs have a different signing key. Uninstall the previous version before installing your own build.
+Self-built APKs have a different signing key: uninstall the previous version first.
